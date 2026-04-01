@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Document</title>
+</head>
+
+<body>
+
+<script src="/socket.io/socket.io.js"></script>
+
+<script>
+const socket = io();
+
+socket.on('connect',()=>{
+    console.log("connected");
+
+    // socket.on("message",(msg)=>{
+    //     document.write("received message: ", msg);
+    // });
+    socket.emit("messagge","hello from client")
+});
+</script>
+
+</body>
+</html>

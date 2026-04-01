@@ -1,0 +1,34 @@
+body{
+    overflow-x : hidden;
+
+}
+
+body.light{
+    background: linear-gradient(135deg, #c4b5fd 0%, #8aeaea 50%, #91d2f0 100%);
+    color: #1e293b;
+}
+
+body.dark{
+    background:linear-gradient(rgb(4, 2, 50),rgb(1, 34, 57));
+    color: white;
+}
+
+#light{
+     background: linear-gradient(rgb(1, 152, 152), rgb(2, 81, 81), rgb(2, 43, 43));
+            width: 150px;
+            height: 50px;
+            font-size: 20px;
+            color: white;
+            font-weight: 500;
+            border-radius: 10px;
+}
+#dark{
+background:linear-gradient(rgb(176, 51, 51),rgb(163, 17, 17),rgb(98,1,1));           
+ width: 150px;
+            height: 50px;
+            font-size: 20px;
+            color: white;
+            font-weight: 500;
+            border-radius: 10px;
+}
+

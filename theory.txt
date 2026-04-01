@@ -1,0 +1,10 @@
+node js:
+asynchronous
+single threaded 
+non blocking
+even driven
+event loop
+event queue
+callback function 
+
+REPL(read,eval,print,loop)

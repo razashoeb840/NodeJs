@@ -1,0 +1,6 @@
+{
+      "id": 1,
+      "name": "laptop",
+      "price": 35000,
+      "stock": 9
+}

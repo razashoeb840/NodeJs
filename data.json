@@ -1,0 +1,9 @@
+[
+
+    {"id":1,"name":"laptop","price":60000},
+    {"id":2,"name":"Mobile","price":3000},
+    {"id":3,"name":"Mouse","price":2000},
+    {"id":4,"name":"Keyboard","price":1500},
+    {"id":5,"name":"Tv","price":70000}
+    
+]
